@@ -26,7 +26,7 @@ Elektronik laboratuvarına hazırlık için tarayıcıda çalışan Türkçe dev
 - Kendi devre çözücüsü (değiştirilmiş düğüm analizi, Newton yöntemi), modeller ngspice ile karşılaştırıldı
 - İki kanallı osiloskop, fonksiyon üreteci, 3B breadboard tezgâhı
 - Komut komut çalışan Arduino Uno (ATmega328P)
-- Laboratuvar föyündeki 9 deneyin devreleri
+- Laboratuvar föyündeki 9 deneyin devreleri; [Elektronik Laboratuvarı](https://yigitkasap.github.io/elektronik-laboratuvari/) çalışma sitesine gömülü
 - 2.200'den fazla birim testi
 
 <sub>TypeScript · React · Astro · Three.js · Vitest — <i>Browser-based circuit simulator with its own solver, oscilloscope, 3D breadboard and Arduino emulation.</i></sub>
@@ -39,23 +39,31 @@ Elektronik laboratuvarına hazırlık için tarayıcıda çalışan Türkçe dev
 
 <table>
   <tr>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <a href="https://yigitkasap.github.io/nukleer-fizik-laboratuvari/"><img alt="Nükleer fizik laboratuvarının 3B modeli" src="https://raw.githubusercontent.com/yigitkasap/nukleer-fizik-laboratuvari/main/readme/lab.jpg"></a><br>
       <b><a href="https://yigitkasap.github.io/nukleer-fizik-laboratuvari/">Nükleer Fizik Laboratuvarı</a></b><br>
       Laboratuvarı ilk kez kullanacak öğrenci için: odanın 3B modeli, sıfırdan 14 ders, 11 adımlı rehberli HPGe gama spektroskopisi simülasyonu, cihaz kılavuzları ve basılı PDF.<br>
       <sub><i>Virtual nuclear physics lab and handbook.</i></sub>
     </td>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <a href="https://yigitkasap.github.io/optik-laboratuvari/"><img alt="Michelson interferometresi 3B sahnesi" src="https://raw.githubusercontent.com/yigitkasap/optik-laboratuvari/main/readme/lab8.jpg"></a><br>
       <b><a href="https://yigitkasap.github.io/optik-laboratuvari/">Optik Laboratuvarı</a></b><br>
       Aynalardan Michelson interferometresine optik deneyleri: bölüm bölüm dersler, sınama soruları ve etkileşimli 3B deney masaları.<br>
       <sub><i>Optics lab lessons with interactive 3D benches.</i></sub>
     </td>
-    <td width="33%" valign="top">
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <a href="https://yigitkasap.github.io/linak-simulasyonu/"><img alt="Klinik linak 3B simülasyonu" src="https://raw.githubusercontent.com/yigitkasap/linak-simulasyonu/main/readme/ana.jpg"></a><br>
       <b><a href="https://yigitkasap.github.io/linak-simulasyonu/">Linak Simülasyonu</a></b><br>
       Klinik doğrusal hızlandırıcının temsili 3B modeli: elektron demeti 7 aşamada, tahmin ve hesap adımlarıyla. Sayısal değerler yayımlanmış kaynaklara dayanır.<br>
       <sub><i>3D educational model of a clinical linear accelerator.</i></sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://yigitkasap.github.io/elektronik-laboratuvari/"><img alt="Elektronik Laboratuvarı: deney sayfasında gömülü devre simülatörü" src="https://raw.githubusercontent.com/yigitkasap/elektronik-laboratuvari/main/readme/simulasyon.jpg"></a><br>
+      <b><a href="https://yigitkasap.github.io/elektronik-laboratuvari/">Elektronik Laboratuvarı</a></b><br>
+      Diyottan MOSFET'e 9 deney: elemanın fiziği, ezberden kurulum için adım adım bağlantı sırası, osiloskop ayarları, uygulama kartları, formül kağıdı ve her deneyde gömülü Devre Simülatörü.<br>
+      <sub><i>Electronics lab lessons with embedded circuit simulations.</i></sub>
     </td>
   </tr>
 </table>
